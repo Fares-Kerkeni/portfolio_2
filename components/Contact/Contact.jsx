@@ -2,7 +2,7 @@
 // CONTACT - Section Contact minimaliste
 // ============================================
 
-import styles from './Contact.module.scss';
+import styles from "./Contact.module.scss";
 
 export default function Contact() {
   return (
@@ -20,9 +20,6 @@ export default function Contact() {
         <a href="mailto:kerkenif11@gmail.com" className={styles.email}>
           kerkenif11@gmail.com
         </a>
-
-        {/* Téléphone */}
-        <p className={styles.phone}>06 41 38 81 23</p>
 
         {/* Liens */}
         <div className={styles.links}>
