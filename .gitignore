@@ -1,0 +1,62 @@
+# ============================================
+# GITIGNORE - Fichiers à ignorer par Git
+# ============================================
+
+# ---- Dépendances ----
+# Dossier node_modules (très lourd, pas besoin de le versionner)
+node_modules/
+
+# ---- Fichiers de build ----
+# Dossier de build Next.js
+.next/
+# Dossier de sortie pour l'export statique
+out/
+# Dossier de build générique
+build/
+dist/
+
+# ---- Fichiers de cache ----
+# Cache npm
+.npm
+# Cache ESLint
+.eslintcache
+
+# ---- Variables d'environnement ----
+# Fichiers .env contenant des secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ---- Fichiers système ----
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ---- IDE et éditeurs ----
+# VS Code
+.vscode/
+
+# JetBrains (WebStorm, PhpStorm, etc.)
+.idea/
+
+# ---- Logs ----
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- Autres ----
+# Fichier de verrouillage Yarn (si tu utilises npm)
+yarn.lock
+# Fichier de verrouillage pnpm (si tu utilises npm)
+pnpm-lock.yaml

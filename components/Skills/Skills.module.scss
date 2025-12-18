@@ -1,0 +1,73 @@
+// ============================================
+// SKILLS - Style minimaliste
+// ============================================
+
+.skills {
+  padding: var(--section-padding) 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--padding-x);
+}
+
+// Titre
+.title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-gray);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+}
+
+// Catégories
+.categories {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.category {
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--color-border);
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}
+
+.categoryName {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-white);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+// Liste
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+// Skill badge
+.skill {
+  padding: 8px 16px;
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  font-size: 13px;
+  color: var(--color-gray-light);
+  transition: all 0.2s;
+
+  &:hover {
+    border-color: var(--color-gray);
+    color: var(--color-white);
+  }
+}

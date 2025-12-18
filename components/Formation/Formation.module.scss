@@ -1,0 +1,452 @@
+// ============================================
+// STYLES DE FORMATION - Section Formation
+// ============================================
+// Styles pour la timeline de formation
+// et les cartes de certification
+// ============================================
+
+// ---- Section Formation ----
+.formation {
+  // Padding vertical
+  padding: var(--spacing-section) 0;
+  // Fond alterné
+  background-color: var(--color-surface);
+}
+
+// ---- Conteneur ----
+.container {
+  // Largeur maximale
+  max-width: var(--max-width);
+  // Centrage
+  margin: 0 auto;
+  // Padding horizontal
+  padding: 0 var(--padding-mobile);
+}
+
+// ---- En-tête de section ----
+.sectionHeader {
+  // Flexbox horizontal
+  display: flex;
+  // Alignement vertical
+  align-items: center;
+  // Espace
+  gap: 20px;
+  // Marge en bas
+  margin-bottom: 60px;
+}
+
+// ---- Numéro de section ----
+.sectionNumber {
+  // Police monospace
+  font-family: monospace;
+  // Couleur d'accent
+  color: var(--color-accent);
+  // Taille
+  font-size: 1rem;
+}
+
+// ---- Titre de section ----
+.sectionTitle {
+  // Police serif
+  font-family: var(--font-serif);
+  // Taille
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  // Couleur blanche
+  color: var(--color-text-light);
+  // Pas de gras
+  font-weight: 400;
+  // Pas de marge
+  margin-bottom: 0;
+}
+
+// ---- Ligne décorative ----
+.sectionLine {
+  // Flexible
+  flex: 1;
+  // Hauteur
+  height: 1px;
+  // Dégradé
+  background: linear-gradient(
+    to right,
+    var(--color-surface-light),
+    transparent
+  );
+}
+
+// ---- Contenu (2 colonnes) ----
+.content {
+  // Flexbox
+  display: flex;
+  // Espace
+  gap: 60px;
+  // Alignement au début
+  align-items: flex-start;
+}
+
+// Timeline prend plus de place
+.timeline {
+  flex: 2;
+}
+
+// Certifications prend moins de place
+.certifications {
+  flex: 1;
+}
+
+// ---- Timeline ----
+.timeline {
+  // Position relative pour la ligne
+  position: relative;
+  // Padding à gauche pour la ligne
+  padding-left: 30px;
+}
+
+// ---- Ligne verticale de la timeline ----
+.timelineLine {
+  // Position absolue
+  position: absolute;
+  // À gauche
+  left: 6px;
+  // Du haut au bas
+  top: 0;
+  bottom: 0;
+  // Largeur
+  width: 2px;
+  // Dégradé de couleur
+  background: linear-gradient(
+    to bottom,
+    var(--color-accent),
+    var(--color-surface-light)
+  );
+}
+
+// ---- Item de la timeline ----
+.timelineItem {
+  // Position relative pour le point
+  position: relative;
+  // Marge en bas
+  margin-bottom: 40px;
+
+  // Dernier item sans marge
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+// ---- Point sur la timeline ----
+.timelineDot {
+  // Position absolue
+  position: absolute;
+  // À gauche (sur la ligne)
+  left: -30px;
+  // En haut
+  top: 5px;
+  // Dimensions
+  width: 14px;
+  height: 14px;
+  // Rond
+  border-radius: 50%;
+  // Fond
+  background-color: var(--color-surface);
+  // Bordure
+  border: 2px solid var(--color-surface-light);
+  // Transition
+  transition: all 0.3s ease;
+}
+
+// ---- Item actuel ----
+.current {
+  // Le point est coloré
+  .timelineDot {
+    border-color: var(--color-accent);
+    background-color: var(--color-accent);
+  }
+}
+
+// ---- Animation du point actuel ----
+.dotPulse {
+  // Position absolue
+  position: absolute;
+  // Centré
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  // Dimensions plus grandes
+  width: 24px;
+  height: 24px;
+  // Rond
+  border-radius: 50%;
+  // Fond semi-transparent
+  background-color: var(--color-accent);
+  opacity: 0.3;
+  // Animation de pulsation
+  animation: pulse 2s ease-out infinite;
+}
+
+// ---- Animation de pulsation ----
+@keyframes pulse {
+  0% {
+    transform: translate(-50%, -50%) scale(0.5);
+    opacity: 0.5;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.5);
+    opacity: 0;
+  }
+}
+
+// ---- Contenu de l'item ----
+.timelineContent {
+  // Fond
+  background-color: var(--color-background);
+  // Padding
+  padding: 25px;
+  // Coins arrondis
+  border-radius: var(--border-radius);
+  // Bordure
+  border: 1px solid var(--color-surface-light);
+  // Transition
+  transition: all 0.3s ease;
+
+  // Survol
+  &:hover {
+    border-color: var(--color-accent);
+    transform: translateX(5px);
+  }
+}
+
+// ---- Période ----
+.period {
+  // Affichage inline-block
+  display: inline-block;
+  // Couleur d'accent
+  color: var(--color-accent);
+  // Police monospace
+  font-family: monospace;
+  // Taille
+  font-size: 0.9rem;
+  // Marge en bas
+  margin-bottom: 10px;
+}
+
+// ---- Titre de l'item ----
+.itemTitle {
+  // Police sans-serif
+  font-family: var(--font-sans);
+  // Taille
+  font-size: 1.3rem;
+  // Couleur blanche
+  color: var(--color-text-light);
+  // Semi-bold
+  font-weight: 600;
+  // Marge en bas
+  margin-bottom: 5px;
+}
+
+// ---- École ----
+.school {
+  // Couleur grise
+  color: var(--color-text-muted);
+  // Taille
+  font-size: 0.95rem;
+  // Marge en bas
+  margin-bottom: 10px;
+}
+
+// ---- Description ----
+.description {
+  // Couleur
+  color: var(--color-text);
+  // Hauteur de ligne
+  line-height: 1.6;
+  // Taille
+  font-size: 0.95rem;
+  // Marge en bas
+  margin-bottom: 15px;
+}
+
+// ---- Modules ----
+.modules {
+  // Flexbox avec wrap
+  display: flex;
+  flex-wrap: wrap;
+  // Espace
+  gap: 8px;
+}
+
+// ---- Module individuel ----
+.module {
+  // Fond
+  background-color: var(--color-surface);
+  // Couleur
+  color: var(--color-text-muted);
+  // Padding
+  padding: 5px 12px;
+  // Coins arrondis
+  border-radius: 4px;
+  // Petite taille
+  font-size: 0.8rem;
+}
+
+
+// ============================================
+// CERTIFICATIONS
+// ============================================
+
+// ---- Conteneur des certifications ----
+.certifications {
+  // Sticky pour rester visible au scroll
+  position: sticky;
+  top: 100px;
+}
+
+// ---- Titre des certifications ----
+.certTitle {
+  // Police sans-serif
+  font-family: var(--font-sans);
+  // Taille
+  font-size: 1.3rem;
+  // Couleur blanche
+  color: var(--color-text-light);
+  // Semi-bold
+  font-weight: 600;
+  // Marge en bas
+  margin-bottom: 25px;
+  // Bordure en bas
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--color-surface-light);
+}
+
+// ---- Liste des certifications ----
+.certList {
+  // Flexbox vertical
+  display: flex;
+  flex-direction: column;
+  // Espace
+  gap: 15px;
+}
+
+// ---- Carte de certification ----
+.certCard {
+  // Flexbox horizontal
+  display: flex;
+  // Alignement
+  align-items: center;
+  // Espace
+  gap: 15px;
+  // Fond
+  background-color: var(--color-background);
+  // Padding
+  padding: 20px;
+  // Coins arrondis
+  border-radius: var(--border-radius);
+  // Bordure
+  border: 1px solid var(--color-surface-light);
+  // Transition
+  transition: all 0.3s ease;
+
+  // Survol
+  &:hover {
+    border-color: var(--color-accent);
+    transform: translateY(-3px);
+  }
+}
+
+// ---- Icône de certification ----
+.certIcon {
+  // Taille
+  font-size: 2rem;
+  // Flexbox pour centrer
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  // Dimensions fixes
+  width: 50px;
+  height: 50px;
+  // Fond
+  background-color: var(--color-surface);
+  // Coins arrondis
+  border-radius: var(--border-radius);
+}
+
+// ---- Infos de certification ----
+.certInfo {
+  // Flex pour prendre l'espace
+  flex: 1;
+}
+
+// ---- Nom de certification ----
+.certName {
+  // Police sans-serif
+  font-family: var(--font-sans);
+  // Taille
+  font-size: 1rem;
+  // Couleur blanche
+  color: var(--color-text-light);
+  // Semi-bold
+  font-weight: 500;
+  // Marge en bas
+  margin-bottom: 3px;
+}
+
+// ---- Détails de certification ----
+.certDetails {
+  // Couleur grise
+  color: var(--color-text-muted);
+  // Taille
+  font-size: 0.85rem;
+  // Pas de marge
+  margin-bottom: 0;
+}
+
+
+// ============================================
+// RESPONSIVE
+// ============================================
+
+// ---- Tablette ----
+@media (max-width: 900px) {
+  .content {
+    // Une seule colonne
+    flex-direction: column;
+    // Moins d'espace
+    gap: 50px;
+  }
+
+  .timeline,
+  .certifications {
+    flex: none;
+    width: 100%;
+  }
+
+  .certifications {
+    // Plus de sticky
+    position: static;
+  }
+}
+
+// ---- Mobile ----
+@media (max-width: 600px) {
+  .sectionHeader {
+    // Wrap
+    flex-wrap: wrap;
+  }
+
+  .sectionLine {
+    // En dessous
+    order: 3;
+    width: 100%;
+  }
+
+  .timelineContent {
+    // Moins de padding
+    padding: 20px;
+  }
+
+  .certCard {
+    // Direction verticale
+    flex-direction: column;
+    // Centrage
+    text-align: center;
+  }
+}

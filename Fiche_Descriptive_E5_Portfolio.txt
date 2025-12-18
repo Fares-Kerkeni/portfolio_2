@@ -1,0 +1,191 @@
+================================================================================
+BTS SERVICES INFORMATIQUES AUX ORGANISATIONS                    SESSION 2025
+Épreuve E5 - Conception et développement d'applications (option SLAM)
+ANNEXE 7-1-B : Fiche descriptive de réalisation professionnelle (recto)
+================================================================================
+
+DESCRIPTION D'UNE RÉALISATION PROFESSIONNELLE          N° réalisation : 1
+
+Nom, prénom : KERKENI Fares                            N° candidat : __________
+
+[X] Épreuve ponctuelle    [ ] Contrôle en cours de formation    Date: __/__/____
+
+--------------------------------------------------------------------------------
+Organisation support de la réalisation professionnelle
+--------------------------------------------------------------------------------
+L'ESIC - École Supérieure d'Informatique et de Commerce (Malakoff)
+
+--------------------------------------------------------------------------------
+Intitulé de la réalisation professionnelle
+--------------------------------------------------------------------------------
+Développement d'un portfolio web personnel pour le BTS SIO
+
+--------------------------------------------------------------------------------
+Période de réalisation : Décembre 2025       Lieu : L'ESIC / Domicile
+
+Modalité : [X] Seul(e)    [ ] En équipe
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+Compétences travaillées
+--------------------------------------------------------------------------------
+[X] Concevoir et développer une solution applicative
+[X] Assurer la maintenance corrective ou évolutive d'une solution applicative
+[X] Gérer les données
+
+--------------------------------------------------------------------------------
+Conditions de réalisation (ressources fournies, résultats attendus)
+--------------------------------------------------------------------------------
+CONTEXTE :
+Dans le cadre de ma formation BTS SIO option SLAM, j'ai développé un portfolio
+web personnel permettant de présenter mon profil, mes compétences, mes
+expériences professionnelles et ma veille technologique. Ce projet répond au
+besoin de disposer d'une vitrine professionnelle moderne et responsive pour ma
+recherche d'alternance.
+
+RESSOURCES FOURNIES :
+- Cahier des charges : site one-page, design minimaliste full black, responsive
+- Maquette d'inspiration : site concealed.com
+- Données personnelles : CV, informations de contact, expériences
+
+RÉSULTATS ATTENDUS :
+- Application web fonctionnelle et responsive (mobile, tablette, desktop)
+- Interface utilisateur moderne et épurée
+- Navigation fluide entre les sections
+- Section veille technologique avec sources documentées
+- Code source commenté et maintenable
+
+--------------------------------------------------------------------------------
+Description des ressources documentaires, matérielles et logicielles utilisées
+--------------------------------------------------------------------------------
+ENVIRONNEMENT DE DÉVELOPPEMENT :
+- IDE : Visual Studio Code
+- Système d'exploitation : macOS
+- Gestionnaire de versions : Git / GitHub
+
+TECHNOLOGIES UTILISÉES :
+- Framework : Next.js 14 (React)
+- Langage : JavaScript (JSX)
+- Styles : SCSS Modules
+- Responsive : CSS Flexbox, Media Queries
+
+DOCUMENTATION CONSULTÉE :
+- Documentation officielle Next.js (nextjs.org)
+- Documentation React (react.dev)
+- Documentation SCSS (sass-lang.com)
+
+--------------------------------------------------------------------------------
+Modalités d'accès aux productions et à leur documentation
+--------------------------------------------------------------------------------
+ACCÈS AU CODE SOURCE :
+- Repository GitHub : https://github.com/fareskerkeni/portfolio-bts-sio
+
+ACCÈS À L'APPLICATION :
+- Exécution locale : npm run dev (http://localhost:3000)
+
+DOCUMENTATION :
+- README.md dans le repository GitHub
+- Commentaires dans le code source
+
+================================================================================
+                                    PAGE 2
+================================================================================
+BTS SERVICES INFORMATIQUES AUX ORGANISATIONS                    SESSION 2025
+Épreuve E5 - Conception et développement d'applications (option SLAM)
+ANNEXE 7-1-B : Fiche descriptive de réalisation professionnelle (verso)
+================================================================================
+
+Descriptif de la réalisation professionnelle, y compris les productions
+réalisées et schémas explicatifs
+
+--------------------------------------------------------------------------------
+1. PRÉSENTATION DU PROJET
+--------------------------------------------------------------------------------
+Le portfolio BTS SIO est une application web one-page développée avec Next.js
+et SCSS. Il présente mon profil professionnel de manière moderne et responsive,
+avec un design minimaliste full black.
+
+--------------------------------------------------------------------------------
+2. ARCHITECTURE TECHNIQUE
+--------------------------------------------------------------------------------
+portfolio-bts-sio/
+├── app/                    # Pages Next.js (App Router)
+│   ├── layout.jsx          # Layout principal
+│   ├── page.jsx            # Page d'accueil
+│   └── globals.css         # Import des styles
+├── components/             # Composants React
+│   ├── Header/             # Navigation
+│   ├── Hero/               # Section d'accueil
+│   ├── About/              # À propos
+│   ├── Skills/             # Compétences (4 catégories)
+│   ├── Projects/           # Expériences & Projets
+│   ├── Veille/             # Veille technologique
+│   ├── Contact/            # Coordonnées
+│   └── Footer/             # Pied de page
+├── styles/
+│   └── globals.scss        # Variables CSS, reset, typographie
+└── public/                 # Assets statiques
+
+--------------------------------------------------------------------------------
+3. FONCTIONNALITÉS DÉVELOPPÉES
+--------------------------------------------------------------------------------
+NAVIGATION :
+- Header fixe avec navigation par ancres
+- Menu burger responsive pour mobile
+- Scroll smooth entre les sections
+
+SECTIONS DU PORTFOLIO :
+- Hero : Présentation avec nom, titre et boutons d'action
+- About : Profil professionnel et informations clés (formation, lieu, dispo)
+- Skills : Compétences en 4 catégories (Dev, BDD, Réseaux, Fibre optique)
+- Projects : 4 expériences professionnelles en format galerie
+- Veille : 2 articles (IA pour le dev, faille React CVE-2025-55182)
+- Contact : Email, téléphone, liens GitHub/LinkedIn/CV
+- Footer : Copyright
+
+--------------------------------------------------------------------------------
+4. CHOIX TECHNIQUES JUSTIFIÉS
+--------------------------------------------------------------------------------
+| Choix         | Justification                                              |
+|---------------|-----------------------------------------------------------|
+| Next.js       | Framework React moderne avec SSR, optimisé pour le SEO    |
+| SCSS Modules  | Styles scopés par composant, évite les conflits CSS       |
+| Flexbox       | Layout flexible et responsive                              |
+| CSS Variables | Thème centralisé, facilite la maintenance                 |
+| Full Black    | Design tendance, professionnel et épuré                   |
+
+--------------------------------------------------------------------------------
+5. DIFFICULTÉS RENCONTRÉES ET SOLUTIONS
+--------------------------------------------------------------------------------
+| Problème                      | Solution                                    |
+|------------------------------|---------------------------------------------|
+| Responsive du menu           | Menu burger avec état React (useState)      |
+| Organisation des compétences | Catégories avec mapping dynamique           |
+| Veille à jour                | Recherche sources récentes (déc. 2025)      |
+
+--------------------------------------------------------------------------------
+6. VEILLE TECHNOLOGIQUE INTÉGRÉE
+--------------------------------------------------------------------------------
+Article 1 : L'IA révolutionne le développement en 2025
+- GitHub Copilot, Cursor, Claude Code
+- 90% des équipes utilisent l'IA, +50% productivité
+- Sources : DEV.to, Toolbit, Render Blog
+
+Article 2 : CVE-2025-55182 - Faille critique React Server Components
+- Score CVSS 10.0, exécution de code à distance
+- 571 000+ serveurs vulnérables
+- Sources : React.dev, Microsoft Security Blog, Palo Alto Unit42
+
+--------------------------------------------------------------------------------
+7. ÉVOLUTIONS POSSIBLES
+--------------------------------------------------------------------------------
+- Ajout d'un mode clair/sombre
+- Intégration d'un blog
+- Animations au scroll
+- Formulaire de contact avec envoi d'email
+- Déploiement sur Vercel
+
+================================================================================
+Date de rédaction : Décembre 2025
+Signature du candidat :
+================================================================================

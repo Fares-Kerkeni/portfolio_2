@@ -1,0 +1,107 @@
+// ============================================
+// HERO - Style minimaliste
+// ============================================
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 80px;
+}
+
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--padding-x);
+}
+
+// Intro
+.intro {
+  font-size: 14px;
+  color: var(--color-gray);
+  margin-bottom: 16px;
+}
+
+// Nom
+.name {
+  font-size: clamp(48px, 8vw, 80px);
+  font-weight: 600;
+  color: var(--color-white);
+  line-height: 1.1;
+  margin-bottom: 16px;
+  letter-spacing: -2px;
+}
+
+// Titre
+.title {
+  font-size: 18px;
+  color: var(--color-gray-light);
+  margin-bottom: 24px;
+
+  span {
+    color: var(--color-gray);
+  }
+}
+
+// Description
+.description {
+  font-size: 16px;
+  color: var(--color-gray);
+  max-width: 500px;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+// Boutons
+.cta {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btnPrimary {
+  padding: 14px 28px;
+  background: var(--color-white);
+  color: var(--color-bg);
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 4px;
+  transition: all 0.2s;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+.btnSecondary {
+  padding: 14px 28px;
+  background: transparent;
+  color: var(--color-white);
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  transition: all 0.2s;
+
+  &:hover {
+    border-color: var(--color-gray);
+  }
+}
+
+// ============================================
+// RESPONSIVE
+// ============================================
+
+@media (max-width: 768px) {
+  .name {
+    font-size: clamp(40px, 10vw, 56px);
+  }
+
+  .cta {
+    flex-direction: column;
+
+    a {
+      text-align: center;
+    }
+  }
+}

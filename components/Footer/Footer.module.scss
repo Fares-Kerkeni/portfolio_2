@@ -1,0 +1,21 @@
+// ============================================
+// FOOTER - Style minimaliste
+// ============================================
+
+.footer {
+  padding: 40px 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--padding-x);
+  text-align: center;
+}
+
+.copyright {
+  font-size: 14px;
+  color: var(--color-gray);
+  margin: 0;
+}
